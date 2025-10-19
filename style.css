@@ -1,0 +1,177 @@
+/* VSOL Business Manager styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5fcff;
+}
+
+#header {
+    background-color: #0d8ae6;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+#app-container {
+    display: flex;
+    height: calc(100vh - 100px);
+}
+
+/* Sidebar */
+#sidebar {
+    width: 200px;
+    background-color: #e3f2fd;
+    padding-top: 1rem;
+}
+
+#sidebar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#sidebar .nav-item {
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    color: #01579b;
+}
+
+#sidebar .nav-item:hover,
+#sidebar .nav-item.active {
+    background-color: #bbdefb;
+}
+
+/* Content */
+#content {
+    flex: 1;
+    padding: 1rem 2rem;
+    overflow-y: auto;
+}
+
+.section {
+    display: none;
+}
+
+.active-section {
+    display: block;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+table th,
+table td {
+    padding: 0.5rem;
+    border: 1px solid #90caf9;
+    text-align: left;
+}
+
+table th {
+    background-color: #e3f2fd;
+    color: #0d47a1;
+}
+
+/* Buttons */
+.primary-btn {
+    background-color: #0d8ae6;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0.5rem 0;
+}
+
+.primary-btn:hover {
+    background-color: #0c7cd5;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.card {
+    flex: 1;
+    background-color: #e3f2fd;
+    border: 1px solid #bbdefb;
+    border-radius: 6px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.card .value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 1rem;
+    max-width: 600px;
+    width: 100%;
+    border-radius: 8px;
+    overflow-y: auto;
+    max-height: 90vh;
+}
+
+/* Form styles within modal */
+#modal-content form label {
+    display: block;
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+
+#modal-content form input,
+#modal-content form select,
+#modal-content form textarea {
+    width: 100%;
+    padding: 0.4rem;
+    margin-top: 0.25rem;
+    border: 1px solid #90caf9;
+    border-radius: 4px;
+}
+
+#modal-content form .form-row {
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* Invoice subsection headings */
+.invoice-subsection {
+    margin-top: 1rem;
+}
+
+.invoice-subsection h3 {
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    color: #0d47a1;
+}
+
+/* Informational notes beneath section headings */
+.note {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
